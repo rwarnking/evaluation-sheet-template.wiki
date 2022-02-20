@@ -198,28 +198,23 @@ this allows to have custom names inside the databases while still being
 able to access them.
 
 For the `particpants.csv`:
-- `\def\personid{Matrikelnr}` (`82`)
-- `\def\firstname{Vorname}` (`83`)
-- `\def\lastname{Nachname}` (`84`)
-- `\def\studyfield{Studiengaenge}` (`85`)
-- `\def\droppedout{droppedout}` (`86`)
+- `\def\personidKey{Matrikelnr}` (`82`)
+- `\def\firstnameKey{Vorname}` (`83`)
+- `\def\lastnameKey{Nachname}` (`84`)
+- `\def\studyfieldKey{Studiengaenge}` (`85`)
 
 For the `groups.csv`:
-<!--
-- `\def\tutoridKey{tutorid}`
-- `\def\groupidKey{groupid}`
-- `\def\dateKey{date}`
-- `\def\participantsKey{participants}`
-- `\def\droppedoutKey{droppedout}` 
--->
-- TODO
+- `\def\tutoridKey{tutorid}` (`88`)
+- `\def\groupidKey{groupid}` (`89`)
+- `\def\dateKey{date}` (`90`)
+- `\def\participantsKey{participants}` (`91`)
+- `\def\activeKey{droppedout}` (`92`)
 
 For the `sheet_XX.csv`:
-<!-- - `\def\taskidKey{taskid}` -->
-<!-- - `\def\titleKey{title}` -->
-- `\def\pointsKey{points}` (`88`)
-- TODO
-<!-- - `\def\descriptionKey{description}` -->
+- `\def\taskidKey{taskid}` (`95`)
+- `\def\titleKey{title}` (`96`)
+- `\def\pointsKey{points}` (`97`)
+- `\def\descriptionKey{description}` (`98`)
 
 The `sheet_XX_points.csv` has only the `groupid` column that is not an
 arbitrary assignment number, and the `grouid`-key is reused from the `groups.csv`.
